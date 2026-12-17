@@ -103,3 +103,12 @@ GEO series pages: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=<GSE id>
 
 - 20261215: single-cell integration, clustering, pseudobulk activity and network proximity permutations
 - 20261216: docking
+
+## Revision scripts (added after release v1.0.0)
+
+These scripts were added during revision. They are on the main branch and are not part of the Zenodo v1.0.0 archive.
+
+- 01_bulk_DE/25_sensitivity_GSE55457_ageSex_and_REML2_20261218.R: GSE55457 age and sex adjusted model for the 55 synovial DEGs, and REML pooling of the two synovial check cohorts GSE206848 and GSE82107. It reads the outputs of the bulk scripts above.
+- 07_figures/fig1_flowchart_v3.py: Fig. 1 version 3. It stops if the output file already exists.
+
+The isorhamnetin-PTGS2 sensitivity docking used the same receptor, grid box and settings as 06_docking/run_docking_compounds.py.
