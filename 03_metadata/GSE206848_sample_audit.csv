@@ -1,0 +1,17 @@
+GSE,GSM,sample_title,source_name,characteristics,GPL,group_original,group_final,tissue,site,age,sex,grade,BMI,donor_id,note
+GSE206848,GSM6265690,NS1,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS1,
+GSE206848,GSM6265691,NS2,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS2,
+GSE206848,GSM6265692,NS3,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS3,
+GSE206848,GSM6265693,NS4,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS4,
+GSE206848,GSM6265694,NS5,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS5,
+GSE206848,GSM6265695,NS8,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS8,
+GSE206848,GSM6265696,NS10,KNEE Synovium,tissue: Normal synovium procured at autopsy,GPL570,Control,Control,synovium,knee,not reported,not reported,not reported,not reported,NS10,
+GSE206848,GSM6265697,OAS1,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS1,
+GSE206848,GSM6265698,OAS2,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS2,
+GSE206848,GSM6265699,OAS6,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS6,
+GSE206848,GSM6265700,OAS7,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS7,
+GSE206848,GSM6265701,OAS8,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS8,
+GSE206848,GSM6265702,OAS9,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS9,
+GSE206848,GSM6265703,OAS10,KNEE Synovium,tissue: Late stage OA - synovium procured during knee replacement surgery,GPL570,OA,OA,synovium,knee,not reported,not reported,not reported,not reported,OAS10,
+GSE206848,GSM6265704,RAS5,KNEE Synovium,tissue: Late stage RA - synovium procured during knee replacement surgery,GPL570,Excluded,Excluded,synovium,knee,not reported,not reported,not reported,not reported,RAS5,RA or other non-OA disease
+GSE206848,GSM6265705,RAS7,KNEE Synovium,tissue: Late stage RA - synovium procured during knee replacement surgery,GPL570,Excluded,Excluded,synovium,knee,not reported,not reported,not reported,not reported,RAS7,RA or other non-OA disease

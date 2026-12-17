@@ -1,0 +1,12 @@
+data/
+results/
+02_raw_geo/
+04_processed/
+05_results/
+06_figures/
+07_figures_SR/
+07_logs/
+__pycache__/
+*.pyc
+.Rhistory
+.RData

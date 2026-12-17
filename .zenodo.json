@@ -1,0 +1,31 @@
+{
+  "title": "Tissue-stratified multi-cohort transcriptomics and donor-level single-cell localization of knee osteoarthritis with network proximity analysis of Dingtong Jianbu Decoction",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Wang, Xinyu",
+      "affiliation": "Department of Traditional Therapies, Guangxi Orthopedic Hospital; Guangxi University of Traditional Chinese Medicine"
+    },
+    {
+      "name": "Liu, Jing",
+      "affiliation": "Department of Traditional Therapies, Guangxi Orthopedic Hospital"
+    },
+    {
+      "name": "Hu, Yunxiang",
+      "affiliation": "Department of Traditional Therapies, Guangxi Orthopedic Hospital"
+    },
+    {
+      "name": "Wang, Chudong",
+      "affiliation": "Guangxi University of Traditional Chinese Medicine"
+    },
+    {
+      "name": "Rao, Junjie",
+      "affiliation": "Guangxi University of Traditional Chinese Medicine"
+    },
+    {
+      "name": "Meng, Lin",
+      "affiliation": "Department of Joint Disorders, Guangxi Orthopedic Hospital"
+    }
+  ]
+}

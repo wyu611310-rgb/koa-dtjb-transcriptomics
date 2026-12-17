@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript."
+title: "Tissue-stratified multi-cohort transcriptomics and donor-level single-cell localization of knee osteoarthritis with network proximity analysis of Dingtong Jianbu Decoction"
+type: software
+license: MIT
+authors:
+  - given-names: Xinyu
+    family-names: Wang
+  - given-names: Jing
+    family-names: Liu
+  - given-names: Yunxiang
+    family-names: Hu
+  - given-names: Chudong
+    family-names: Wang
+  - given-names: Junjie
+    family-names: Rao
+  - given-names: Lin
+    family-names: Meng
